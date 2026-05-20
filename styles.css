@@ -1,41 +1,29 @@
- {
-   margin: 0px;
-   padding: 0px;
- }
-
- body {
-   /* top level page behavior */
-   margin: 0;
-   min-height: 100dvh;
-   display: flex;
-   flex-direction: column;
-   align-items: center;
-   justify-content: center;
-   position: relative;
-   overflow-x: hidden;
-   overflow-y: auto;
- }
-
- .bg {
-   background:
-     linear-gradient(0deg, rgba(10, 10, 10, 1) 7%, rgba(20, 20, 20, 0.65) 15%, rgba(0, 0, 0, 0) 25%),
-     url("./background-images/1920x1080_Seattle.png") center/cover no-repeat;
- }
-
- .omada body {
-   justify-self: end;
-   margin: 0;
- }
+.page {
+  min-height: 100dvh;
+  background:
+    /*linear-gradient(0deg, rgba(10, 10, 10, 1) 7%, rgba(20, 20, 20, 0.65) 15%, rgba(0, 0, 0, 0) 25%),*/
+    url("./background-images/1920x1080_Seattle.webp") 30% center / cover no-repeat;
+  display: flex;
+  justify-content: flex-start;
+  margin: 0rem;
+}
 
 
- .card {
-   display: flex;
-   flex-direction: column;
-   backdrop-filter: blur(7px);
-   -webkit-backdrop-filter: blur(7px);
-   box-shadow: 15px 15px 35px #000000;
-   margin: 5%;
-   height: min(90vw, 20rem);
-   width: min(90vw, 20rem);
-   border-radius: 50px;
- }
+.panel {
+  width: clamp(360px, 30%, 520px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+  /* glass effect */
+  /* use dark blue background */
+  background: rgba(20, 30, 50, 0.20);
+  color: white;
+  backdrop-filter: blur(10px) saturate(1.4);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4);
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 12px 0px 40px -8px rgba(0, 0, 0, 0.35);
+  /*border-radius: 0 1.5rem 1.5rem 0;*/
+}
